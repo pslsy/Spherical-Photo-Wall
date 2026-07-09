@@ -1,0 +1,19 @@
+{
+  "name": "picture",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "three": "^0.166.1"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.40.1",
+    "pngjs": "^7.0.0"
+  }
+}

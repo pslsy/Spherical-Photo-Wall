@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>球面影集</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar" aria-label="照片墙信息">
+        <div>
+          <p class="kicker">Photo sphere</p>
+          <h1>球面影集</h1>
+        </div>
+        <p class="counter"><span id="imageCount">0</span> images</p>
+      </header>
+
+      <section class="stage" aria-label="可旋转照片墙">
+        <canvas id="sphereCanvas"></canvas>
+        <div class="empty" id="emptyState" hidden>img 目录中没有可显示的图片</div>
+      </section>
+
+      <aside class="viewer" id="viewer" aria-hidden="true">
+        <button class="close" id="closeViewer" type="button" aria-label="关闭预览">×</button>
+        <figure class="viewer-frame">
+          <img id="viewerImage" alt="" />
+          <figcaption id="viewerCaption"></figcaption>
+        </figure>
+      </aside>
+    </main>
+
+    <script type="module" src="./script.js"></script>
+  </body>
+</html>
