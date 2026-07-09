@@ -49,7 +49,7 @@ npm -v
 进入项目目录：
 
 ```powershell
-cd D:\Learn\ai_test\picture
+cd 盘符\url路径\picture
 ```
 
 第一次运行前安装依赖：
